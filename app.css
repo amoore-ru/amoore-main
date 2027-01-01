@@ -345,3 +345,7 @@ html body #adm{background:#111!important;color:#fff}html[data-theme=light] body 
 html[data-theme=light] #core{background:#fff}
 #core iframe{flex:1;width:100%;border:0}
 html body.in-core :is(nav,header,#find,.ny-chip,.ny-snow,.amo-lens):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_){display:none!important}
+/* таймер справа не должен накрывать кнопки шапки */
+@media(max-width:439px){html body:has(.ny-chip.ny-top) #app header div:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_){display:none!important}}
+@media(max-width:369px){html body:has(.ny-chip.ny-top) #app header #theme:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_){display:none!important}}
+html body .ny-chip.ny-top:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_){width:max-content!important;white-space:nowrap}
