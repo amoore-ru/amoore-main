@@ -3,7 +3,7 @@ use tauri_plugin_opener::OpenerExt;
 
 // Внутри WebView: только сам сайт и локальная заставка.
 fn internal(u: &Url) -> bool {
-    u.scheme() == "tauri" || u.scheme() == "about" || matches!(u.host_str(), Some("chat.amoore.cc.cd" | "amoore.cc.cd" | "tauri.localhost"))
+    u.scheme() == "tauri" || u.scheme() == "about" || matches!(u.host_str(), Some("chat.amoore.cc.cd" | "core.amoore.cc.cd" | "amoore.cc.cd" | "tauri.localhost"))
 }
 
 const INIT: &str = r#"
