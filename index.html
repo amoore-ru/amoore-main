@@ -1,0 +1,28 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><title>amoore</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1">
+<meta name="theme-color" content="#000"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="amoore-vapid-public-key" content="BI2580jJHmxRP8Y-TnCEyRWVhBlDzFCe84fUofKEJjxr0PXrpvKYy0DznFjZLn6aCGgWwDFNUFtdh2gGuY71Hgk">
+<meta name="amoore-api" content="https://bot-tg-amoore.onrender.com">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="app.css?v=7.1.0-fix18"><link rel="stylesheet" href="amoore-premium.css?v=7.1.0-fix18">
+<link rel="stylesheet" href="amoore-tabbar.css?v=7.1.0-fix18">
+</head><body>
+<div id="splash" aria-label="amoore"><svg class="logo" viewBox="-30 -310 720 620" aria-hidden="true"><circle class="o" cx="250" cy="0" r="210" fill="none" stroke="currentColor" stroke-width="80"/><rect class="l" x="420" y="-250" width="80" height="500" rx="40" fill="currentColor"/><circle class="p" cx="620" cy="210" r="40" fill="currentColor"/></svg></div>
+<section id="auth" hidden><svg class="logo" viewBox="-30 -310 720 620" aria-hidden="true"><circle class="o" cx="250" cy="0" r="210" fill="none" stroke="currentColor" stroke-width="80"/><rect class="l" x="420" y="-250" width="80" height="500" rx="40" fill="currentColor"/><circle class="p" cx="620" cy="210" r="40" fill="currentColor"/></svg><h1>Вход в amoore</h1><p>Твой личный ИИ. Помнит, о чём вы говорили.</p>
+<p id="autherr" role="alert"></p><div id="login"><form id="af"><input name="email" type="email" placeholder="Почта" aria-label="Почта" required autocomplete="email"><input name="pass" type="password" placeholder="Пароль" aria-label="Пароль" required minlength="6" autocomplete="current-password"><button value="in" class="gold">Войти</button></form><button type="button" class="sso">Войти через amoore id</button><button type="button" id="bycode">Войти по коду из письма</button><button type="button" id="goreg">Создать аккаунт</button></div>
+<form id="rf" hidden><input name="email" type="email" placeholder="Почта" aria-label="Почта" required autocomplete="email"><input name="code" inputmode="numeric" placeholder="Код из письма" aria-label="Код из письма" autocomplete="one-time-code" maxlength="10" hidden><button class="gold">Получить код</button><button type="button" id="gologin">Уже есть аккаунт? Войти</button></form>
+<button type="button" class="adm">Для администраторов</button>
+</section>
+<dialog id="adm" aria-labelledby="admh"><form><h3 id="admh">Вход для администраторов</h3><input name="email" type="email" placeholder="Почта" aria-label="Почта" required autocomplete="username"><input name="pass" type="password" placeholder="Пароль" aria-label="Пароль" required autocomplete="current-password"><p role="alert"></p><button class="gold">Войти</button><button type="button" value="x">Закрыть</button></form></dialog>
+<main id="app" hidden>
+<header><i class="ava">a</i><div><strong>amoore</strong><small id="status">онлайн</small></div><button id="bell" aria-label="Уведомления"></button><button id="theme" aria-label="Сменить тему">◐</button></header>
+<div id="feed" aria-live="polite"></div><button id="down" hidden>↓ Новое сообщение</button>
+<form id="send"><textarea rows="1" maxlength="4000" placeholder="Сообщение" aria-label="Сообщение"></textarea><button id="go" aria-label="Отправить">↑</button></form>
+<div id="news" class="page" hidden></div>
+<div id="profile" class="page" hidden></div>
+<button id="find" aria-label="Поиск">⌕</button><dialog id="search" aria-label="Поиск"><input placeholder="Поиск" aria-label="Запрос"><div></div></dialog>
+<dialog id="story"><h2></h2><small></small><p></p><button>Закрыть</button></dialog>
+<dialog id="notes" aria-label="Уведомления"><h3>Уведомления</h3><div></div><button>Закрыть</button></dialog>
+<nav><i></i><button data-tab="chat" aria-current="page" aria-label="Чат">Чат</button><button data-tab="news" aria-label="Новости">Новости</button><button data-tab="profile" aria-label="Профиль">Профиль</button></nav></main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script><script src="amoore-id.js?v=7.1.0-fix18"></script><script src="profile.js?v=7.1.0-fix18"></script><script src="app.js?v=7.1.0-fix18"></script><script src="amoore-newyear.js?v=7.1.0-fix18" data-site="amoore-chat" defer></script><script src="amoore-tabbar.js?v=7.1.0-fix18" defer></script>
+<script src="amoore-glass.js?v=7.1.0-fix18" defer></script>
+</body></html>

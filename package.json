@@ -1,0 +1,19 @@
+{
+  "name": "amoore-chat",
+  "version": "7.1.0",
+  "private": true,
+  "description": "amoore — оболочка Tauri v2 (macOS .app/.dmg и Android .apk), открывает https://chat.amoore.cc.cd",
+  "scripts": {
+    "tauri": "tauri",
+    "android:init": "tauri android init && node patch-android.mjs",
+    "android:build": "tauri android build --apk --debug",
+    "android:dev": "tauri android dev",
+    "build:mac": "tauri build",
+    "build:mac:universal": "tauri build --target universal-apple-darwin",
+    "android:release": "tauri android build --apk",
+    "dev": "tauri dev"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.0.0"
+  }
+}

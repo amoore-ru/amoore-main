@@ -1,0 +1,6 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>amoore</title><style>
+html,body{margin:0;height:100%;background:radial-gradient(circle at 50% 40%,#1b1430,#05040a 70%);display:grid;place-items:center;font:500 17px -apple-system,Roboto,sans-serif;color:#fff}
+main{text-align:center}img{width:112px;border-radius:28px;box-shadow:0 0 60px #8b5cf680;animation:in .9s cubic-bezier(.2,.9,.3,1.3) both,pulse 1.6s .9s ease-in-out infinite}
+p{letter-spacing:.18em;animation:in .8s .35s both}
+@keyframes in{from{opacity:0;transform:translateY(14px) scale(.85)}}@keyframes pulse{50%{transform:scale(1.05)}}
+</style></head><body><main><img src="icon.png" alt=""><p>amoore</p></main><script>const go=()=>navigator.onLine?location.replace("https://chat.amoore.cc.cd"):document.querySelector("p").innerHTML="Нет сети <button onclick=go()>Повторить</button>";addEventListener("online",go);setTimeout(go,1800)</script></body></html>
